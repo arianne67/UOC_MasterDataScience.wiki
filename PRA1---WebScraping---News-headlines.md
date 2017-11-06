@@ -6,7 +6,7 @@ A tal efecte, s'ha pensat en el següent cas:
 3. Preparació de dades per la seva anàlisi.
 4. Emprar tècniques de _Business Analytics_ per tal d'elaborar un estudi que permeti:
    - Trobar notícies comunes entre publicacions amb un nivell raonable de similitud mitjançant anàlisi de texts.
-   - Un cop trobades, fer un "sentiment analysis" per establir el context positiu/negatiu de la notícia.
+   - Un cop trobades, fer un _Sentiment Analysis_ per establir el context positiu/negatiu de la notícia.
    - A continuació es compararan les diferents publicacions per obtenir un rànquing de "neutralitat" en quant al tractament de les notícies.
 5. En fases posteriors, es podrien utilitzar dades de població, enquestes del CIS, etc. que permetin classificar les publicacions anteriormentes esmentades segons una certa tendència política, intentar segmentar els lectors, etc.
 

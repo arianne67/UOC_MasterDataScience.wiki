@@ -1,0 +1,12 @@
+L'objectiu d'aquesta pràctica és cobrir les fases de captura i emmagatzematge del cicle de vida de les dades.
+A tal efecte, s'ha pensat en el següent cas:
+
+1. Recollir mitjançant tècniques de _**Web Scraping**_ les notícies de portada de diversos diaris generalistes amb una certa rellevància (descartem regionals o monotemàtics).
+2. Les dades es guardaran en un sol arxiu en format CSV.
+3. Emprar tècniques de _Business Analytics_ per tal d'elaborar un estudi que permeti:
+   - Fer un _Sentiment Analysis_ per establir el context positiu/negatiu de la notícia, així com el seu grau de subjectivitat.
+   - Trobar notícies comunes entre publicacions amb un nivell raonable de similitud mitjançant anàlisi de texts, per tal de veure el nivell de rellevància de les notícies entre els diferent medis.
+   - A continuació es compararan les diferents publicacions per obtenir un rànquing de "neutralitat" en quant al tractament de les notícies.
+5. En fases posteriors, es podrien utilitzar dades de població, enquestes del CIS, etc. que permetin classificar les publicacions anteriorment esmentades segons una certa tendència política, intentar segmentar els lectors, etc.
+
+Creiem que el resultat que aportaria aquesta pràctica seria molt interessant per **mesurar la neutralitat dels mitjans de comunicació escrits**.

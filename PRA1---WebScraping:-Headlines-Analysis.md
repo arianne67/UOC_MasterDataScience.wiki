@@ -14,7 +14,8 @@ A tal efecte, s'ha pensat en el següent cas:
 3. Emprar tècniques de _Business Analytics_ per tal d'elaborar un estudi que permeti:
    - Fer un _Sentiment Analysis_ per establir el context positiu/negatiu de la notícia, així com el seu grau de subjectivitat.
    - Trobar notícies comunes entre publicacions amb un nivell raonable de similitud mitjançant anàlisi de texts, per tal de veure el nivell de rellevància de les notícies entre els diferent medis.
-   - A continuació es compararan les diferents publicacions per obtenir un rànquing de "neutralitat" en quant al tractament de les notícies.
+   - A continuació es compararan les diferents publicacions per obtenir un rànquing de "neutralitat" en quant al tractament de les notícies. Aquí podem veure uns dels possibles anàlisis que es podrien realitzar (basat en les dades del fitxer NEWS_20171112_194134.csv).
+![Anàlisi 12/11/17](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/datasets/analysis_20191112.PNG)
 
 5. En fases posteriors, es podrien utilitzar dades de població, enquestes del CIS, etc. que permetin classificar les publicacions anteriorment esmentades segons una certa tendència política, intentar segmentar els lectors, etc.
 

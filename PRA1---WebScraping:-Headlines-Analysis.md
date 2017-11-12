@@ -1,7 +1,8 @@
-L'objectiu d'aquesta pràctica és cobrir les fases de captura i emmagatzematge del cicle de vida de les dades.
+L'objectiu d'aquesta pràctica ([veure enunciat](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/Enunciat.pdf)) és cobrir les fases de captura i emmagatzematge del cicle de vida de les dades.
 A tal efecte, s'ha pensat en el següent cas:
 
 1. Recollir mitjançant tècniques de _**Web Scraping**_ les notícies de portada de diversos diaris generalistes amb una certa rellevància (descartem regionals o monotemàtics).
+   - Fonts de la pràctica (Python).
 2. Les dades es guardaran en un sol arxiu en format CSV.
 3. Emprar tècniques de _Business Analytics_ per tal d'elaborar un estudi que permeti:
    - Fer un _Sentiment Analysis_ per establir el context positiu/negatiu de la notícia, així com el seu grau de subjectivitat.

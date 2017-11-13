@@ -16,8 +16,8 @@ Les dades es guardaran en un sol arxiu (**dataset**) en format CSV.
 
 ## Anàlisi (temptative)
 S'empren tècniques de _Business Analytics_ per tal d'elaborar un estudi que permeti:
-- Fer un _Sentiment Analysis_ per establir el context positiu/negatiu de la notícia, així com el seu grau de subjectivitat (llibreria TextBlob).
-- Trobar notícies comunes entre publicacions amb un nivell raonable de similitud mitjançant anàlisi de texts, per tal de veure el nivell de rellevància de les notícies entre els diferent medis (llibreria FuzzyWuzzy).
+- Fer un _Sentiment Analysis_ per establir el context positiu/negatiu de la notícia, així com el seu grau de subjectivitat (llibreria [[TextBlob](http://textblob.readthedocs.io/en/dev/index.html)]).
+- Trobar notícies comunes entre publicacions amb un nivell raonable de similitud mitjançant anàlisi de texts, per tal de veure el nivell de rellevància de les notícies entre els diferent medis (llibreria [[FuzzyWuzzy](https://github.com/seatgeek/fuzzywuzzy)]).
 - A continuació es compararan les diferents publicacions per obtenir un rànquing de "neutralitat" en quant al tractament de les notícies. Aquí podem veure un dels possibles anàlisis que es podrien realitzar (basat en les dades del dataset NEWS_20171112_194134.csv).
 
 ![Anàlisi 12/11/17](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/datasets/analysis_20191112.PNG)

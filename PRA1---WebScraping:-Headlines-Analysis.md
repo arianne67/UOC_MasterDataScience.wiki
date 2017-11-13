@@ -6,7 +6,7 @@ A tal efecte, s'ha pensat en el següent cas:
    - Fonts de la pràctica: 
      - [WebScraping_News.py](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/WebScraping_News.py): programa principal.
      - [/classes/WebScraping_class.py](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/classes/WebScraping_class.py): classe que conté els mètodes necessaris per realitzar _Web Scraping_.
-   - Recursos utilitzats
+   - [[Recursos utilitzats](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/recursos.MD)]
 
 2. Les dades es guardaran en un sol arxiu (**dataset**) en format CSV.
    - Per cada execució de l'aplicació es genera un nou fitxer anomenat NEWS_YYYYMMDD_HHMMSS.CSV ([veure carpeta](https://github.com/arianne67/UOC_MasterDataScience/tree/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/datasets)).

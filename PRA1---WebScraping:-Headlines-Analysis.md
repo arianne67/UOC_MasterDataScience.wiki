@@ -1,7 +1,7 @@
 L'objectiu d'aquesta pràctica ([veure enunciat](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/Enunciat.pdf)) és cobrir les fases de captura i emmagatzematge del cicle de vida de les dades.
 A tal efecte, s'ha pensat en el següent cas: "Analitzar les notícies de portada de diversos periòdics generalistes amb una certa rellevància (es descarten regionals o monotemàtics).
 
-## WebScraping
+## Web Scraping
 - S'utilitza un fitxer base [DIARIS.CSV](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/datasets/diaris.csv) que conté la llista de diaris a tractar i les seves dades bàsiques por poder fer el _Web Scraping_.
 - Fonts de la pràctica (contenen comentaris extensius de funcionament i estructura): 
   - [WebScraping_News.py](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/WebScraping_News.py): programa principal.

@@ -2,7 +2,7 @@ L'objectiu d'aquesta pràctica ([veure enunciat](https://github.com/arianne67/UO
 A tal efecte, s'ha pensat en el següent cas:
 
 1. Recollir mitjançant tècniques de _**Web Scraping**_ les notícies de portada de diversos diaris generalistes amb una certa rellevància (descartem regionals o monotemàtics).
-   - S'utilitza un fitxer base [DIARIS.CSV](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/diaris.csv) que conté la llista de diaris a tractar i les seves dades bàsiques por poder fer el _Web Scraping_.
+   - S'utilitza un fitxer base [DIARIS.CSV](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/datasets/diaris.csv) que conté la llista de diaris a tractar i les seves dades bàsiques por poder fer el _Web Scraping_.
    - Fonts de la pràctica: 
      - [WebScraping_News.py](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/WebScraping_News.py): programa principal.
      - [/classes/WebScraping_class.py](https://github.com/arianne67/UOC_MasterDataScience/blob/master/Tipologia%20i%20cicle%20de%20vida%20de%20les%20dades/PRA1%20-%20WebScraping%20-%20News%20headlines/classes/WebScraping_class.py): classe que conté els mètodes necessaris per realitzar _Web Scraping_.
